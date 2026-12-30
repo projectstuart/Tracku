@@ -11,7 +11,7 @@ Tracku is a planned Java UI tool for planning and tracking personal or team goal
 
 ## Status
 
-Project setup is in progress. This repository currently contains the project overview; implementation and sample files have not yet been added.
+Project setup is in progress. This repository currently contains the project overview and license files; implementation and sample files have not yet been added.
 
 ## Planned technology
 
@@ -19,3 +19,8 @@ Project setup is in progress. This repository currently contains the project ove
 - Excel-compatible files for project data and reporting.
 
 The exact Java framework, Excel format, and reminder mechanism are still to be decided.
+
+## Licensing
+
+- Software code is licensed under the MIT License in `LICENSE`.
+- Non-code materials are licensed under Creative Commons Attribution 4.0 International; see `LICENSE-CC-BY-4.0.md`.
